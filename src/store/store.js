@@ -3,6 +3,6 @@ import timeEntriesReducer from "./timeEntriesSlice";
 
 export const store = configureStore({
   reducer: {
-    timeEntries: timeEntriesReducer
-  }
+    timeEntries: timeEntriesReducer,
+  },
 });

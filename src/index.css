@@ -4,10 +4,18 @@
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
-body, html, #root { height: 100%; margin: 0; }
-#root { display: contents; }
-* { box-sizing: border-box; }
-
+body,
+html,
+#root {
+  height: 100%;
+  margin: 0;
+}
+#root {
+  display: contents;
+}
+* {
+  box-sizing: border-box;
+}
 
 .app {
   padding: 24px;
